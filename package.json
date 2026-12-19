@@ -1,0 +1,25 @@
+{
+  "name": "seat-vision-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Venue Seat Vision Chrome Extension",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:ui": "vite build --config vite.config.ts",
+    "build:content": "vite build --config vite.content.config.ts",
+    "build:interceptor": "vite build --config vite.interceptor.config.ts",
+    "build:boletomovil": "vite build --config vite.boletomovil.config.ts",
+    "build:funticket": "vite build --config vite.funticket.config.ts",
+    "build": "tsc --noEmit && vite build --config vite.config.ts && vite build --config vite.content.config.ts && vite build --config vite.interceptor.config.ts && vite build --config vite.boletomovil.config.ts && vite build --config vite.funticket.config.ts"
+  },
+  "dependencies": {
+    "preact": "^10.24.3"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.9.1",
+    "@types/chrome": "^0.0.278",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

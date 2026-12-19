@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Seat Vision</title>
+  <meta name="description" content="Privacy Policy for the Seat Vision Chrome Extension. Local-only browser processing, zero data collection, and Chrome Web Store Limited Use compliance." />
+  <link rel="canonical" href="https://vicmac.github.io/seat-vision/privacy" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --code-bg: #f1f5f9;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-subtle: #1e293b;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --accent: #60a5fa;
+        --code-bg: #1e293b;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.9rem;
+    }
+
+    .top-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .top-nav a:hover,
+    .top-nav a:focus-visible {
+      text-decoration: underline;
+    }
+
+    article {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: clamp(1.4rem, 3.5vw, 2.25rem);
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    section {
+      margin-bottom: 1.85rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 1rem 0 0.4rem;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+      color: var(--text-muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.4rem 0 0.85rem;
+      padding-left: 1.3rem;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background-color: var(--code-bg);
+      color: var(--text);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0 0.85rem;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.7rem 0.75rem;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background-color: var(--surface-subtle);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        margin-bottom: 0.75rem;
+        padding: 0.5rem;
+      }
+
+      td {
+        border: none;
+        padding: 0.3rem 0.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav" aria-label="Breadcrumb navigation">
+      <a href="../">&larr; Back to Seat Vision</a>
+      <a href="https://github.com/vicmac/seat-vision" rel="noopener noreferrer">View Source on GitHub</a>
+    </nav>
+
+    <article>
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>Extension:</strong> Seat Vision &middot;
+          <strong>Effective Date:</strong> 2026-12-19 &middot;
+          <strong>Last Updated:</strong> 2026-12-19
+        </p>
+      </header>
+
+      <section aria-labelledby="sec-1">
+        <h2 id="sec-1">1. Summary</h2>
+        <p>
+          <strong>Seat Vision</strong> is a Chrome extension whose sole purpose is to display
+          real-time free vs. sold seat availability, General Admission capacity, and section
+          breakdowns on supported Mexican ticketing platforms.
+        </p>
+        <ul>
+          <li><strong>No data collection:</strong> Seat Vision does not collect, harvest, or store personal user data on any external system.</li>
+          <li><strong>No external transmission:</strong> Seat Vision operates no developer-controlled backend servers and never transmits browsing data, session tokens, or event data to the developer or any third party.</li>
+          <li><strong>No tracking or monetization:</strong> Seat Vision does not sell user data, does not run analytics or telemetry, and does not display or facilitate advertising.</li>
+          <li><strong>Single-purpose use:</strong> Any page or session data accessed by Seat Vision is processed exclusively within your browser to provide its seat availability functionality.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-2">
+        <h2 id="sec-2">2. Local-Only Data Processing</h2>
+        <p>
+          All computation performed by Seat Vision happens locally inside your Chrome browser on
+          supported ticketing domains (<code>superboletos.com</code>, <code>boletomovil.com</code>,
+          and <code>funticket.mx</code>).
+        </p>
+
+        <h3>In-Browser Seat Availability Computation</h3>
+        <p>
+          When you visit an event page on a supported ticketing website, Seat Vision reads venue
+          section and seat-map responses returned by that website directly in browser memory to
+          calculate free seats, sold seats, total capacity, and occupancy percentages for display in
+          the extension HUD and Side Panel.
+        </p>
+
+        <h3>Ephemeral Session Storage (<code>chrome.storage.session</code>)</h3>
+        <p>
+          Seat Vision uses Chrome's volatile, RAM-backed <code>chrome.storage.session</code> API to
+          store two categories of temporary in-browser data:
+        </p>
+        <ul>
+          <li>
+            <strong>Tab-scoped event availability state (<code>events_by_tab</code>):</strong>
+            Normalized section counts, scan progress, and event metadata isolated per browser tab so
+            open tabs do not overwrite one another.
+          </li>
+          <li>
+            <strong>Active-session request parameters (<code>auth_superboletos</code>):</strong>
+            On Superboletos, temporary session tokens, public API configuration parameters, and
+            active transaction identifiers observed during your browsing session are held strictly
+            in <code>chrome.storage.session</code> so the extension can query Superboletos's own
+            seat-map endpoints on your behalf.
+          </li>
+        </ul>
+        <p>
+          Session storage data never leaves your browser except in direct requests to the ticketing
+          website you are already visiting, is never written to persistent local storage, and is
+          automatically cleared when Chrome closes. Passwords, email addresses, names, and payment
+          details are never collected, stored, or logged.
+        </p>
+
+        <h3>Local Preferences (<code>chrome.storage.local</code>)</h3>
+        <p>
+          Seat Vision stores only non-sensitive user preferences strictly on your device using
+          <code>chrome.storage.local</code> (<code>extension_settings</code>,
+          <code>provider_settings</code>, and <code>disclaimer_accepted</code>), including
+          rate-limiting and concurrency settings, HUD collapse state, and acknowledgment of the
+          in-app disclaimer.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-3">
+        <h2 id="sec-3">3. Permissions Used</h2>
+        <p>
+          Seat Vision requests only the minimum Chrome Manifest V3 permissions required for its
+          functionality:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>storage</code></td>
+              <td>
+                Stores user preferences locally in <code>chrome.storage.local</code> and temporary,
+                tab-scoped event and session parameters in <code>chrome.storage.session</code>.
+              </td>
+            </tr>
+            <tr>
+              <td><code>sidePanel</code></td>
+              <td>
+                Displays the Seat Vision venue availability dashboard, section table, settings, and
+                CSV/JSON export controls in the Chrome Side Panel.
+              </td>
+            </tr>
+            <tr>
+              <td><code>activeTab</code></td>
+              <td>
+                Associates the Side Panel view and user-triggered actions with the currently active
+                supported ticketing tab without requesting broad access to unrelated browsing tabs.
+              </td>
+            </tr>
+            <tr>
+              <td>Scoped Host Permissions</td>
+              <td>
+                Strictly limited to <code>https://www.superboletos.com/*</code>,
+                <code>https://web2.superboletos.com/*</code>,
+                <code>https://api.superboletos.com/*</code>,
+                <code>https://boletomovil.com/*</code>,
+                <code>https://www.boletomovil.com/*</code>,
+                <code>https://api.boletomovil.com/*</code>,
+                <code>https://*.funticket.mx/*</code>, and
+                <code>https://funticket.mx/*</code>. Seat Vision does not run on or read data from
+                any other websites.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="sec-4">
+        <h2 id="sec-4">4. Chrome Web Store Limited Use Compliance</h2>
+        <p>
+          Seat Vision complies with the Google Chrome Web Store User Data Policy, including the
+          Limited Use requirements. Specifically:
+        </p>
+        <ul>
+          <li>Access to and use of information from supported ticketing pages is limited strictly to providing and displaying seat availability features directly requested by the user.</li>
+          <li>Seat Vision does not transfer user data to third parties, does not use data for personalized advertising or retargeting, and does not use data to determine creditworthiness or for lending purposes.</li>
+          <li>No human or automated external service reads your browser session data because no data is ever transmitted off your device to the developer.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-5">
+        <h2 id="sec-5">5. Data Retention and Deletion</h2>
+        <ul>
+          <li><strong>Session data:</strong> Ephemeral event states and session request parameters in <code>chrome.storage.session</code> are cleared automatically when you close your browser (and tab-scoped event entries are removed as individual tabs close).</li>
+          <li><strong>Local preferences:</strong> Settings stored in <code>chrome.storage.local</code> remain strictly on your device until you clear extension storage in Chrome or uninstall Seat Vision, which permanently deletes all stored extension data.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-6">
+        <h2 id="sec-6">6. Open-Source Transparency</h2>
+        <p>
+          Seat Vision is open-source software licensed under the MIT License. You can inspect the
+          complete source code, manifest permissions, and build pipeline at
+          <a href="https://github.com/vicmac/seat-vision" rel="noopener noreferrer">https://github.com/vicmac/seat-vision</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-7">
+        <h2 id="sec-7">7. Changes to This Privacy Policy</h2>
+        <p>
+          If Seat Vision's data handling or required permissions change in a future release, this
+          Privacy Policy will be updated accordingly and the <strong>Last Updated</strong> date at
+          the top of this page will be revised. Any material changes will be reflected in the public
+          repository history prior to release.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-8">
+        <h2 id="sec-8">8. Contact</h2>
+        <p>
+          For privacy questions, security reports, or support requests regarding Seat Vision, please
+          open an issue on the public GitHub issue tracker:
+          <a href="https://github.com/vicmac/seat-vision/issues" rel="noopener noreferrer">https://github.com/vicmac/seat-vision/issues</a>.
+        </p>
+      </section>
+    </article>
+
+    <footer>
+      <span>Copyright (c) 2026 vicmac &middot; MIT License</span>
+      <span><a href="../">Seat Vision Home</a> &middot; <a href="https://github.com/vicmac/seat-vision" rel="noopener noreferrer">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>
